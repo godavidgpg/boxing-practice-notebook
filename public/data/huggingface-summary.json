@@ -1,0 +1,41 @@
+{
+  "id": "NealBeans/BoxingDataset",
+  "revision": "f910be7fb8b5999316ed4985668d0bd404d6f8ba",
+  "url": "https://huggingface.co/datasets/NealBeans/BoxingDataset",
+  "checkedAt": "2026-10-03T15:38:53.742Z",
+  "rows": 2278,
+  "sourceVideos": 17,
+  "labels": {
+    "miss_left_hand": 387,
+    "block_left_hand": 190,
+    "head_left_hand": 807,
+    "head_right_hand": 390,
+    "miss_right_hand": 209,
+    "block_right_hand": 96,
+    "body_left_hand": 111,
+    "body_right_hand": 88
+  },
+  "outcomes": {
+    "miss": 596,
+    "block": 286,
+    "head": 1197,
+    "body": 199
+  },
+  "sha256": "e83d716bd6e12b98189adf53c1fb2b99a0ecbcb0e5ae6366af3cfffa381b555e",
+  "files": [
+    ".gitattributes",
+    "README.md",
+    "metadata.csv",
+    "metadata.jsonl"
+  ],
+  "containsVideos": false,
+  "license": "non-commercial/academic; see original dataset terms",
+  "usage": "metadata-and-outcome-label-research-only",
+  "trainedOn": false,
+  "limitations": [
+    "No video bytes in this Hugging Face repository.",
+    "No jab/cross/hook/stance/evade labels.",
+    "A miss cannot be relabeled as an evasion.",
+    "Competition footage differs from a dorm webcam."
+  ]
+}
